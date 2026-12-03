@@ -1,0 +1,46 @@
+
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Git
+.git/
+.gitignore
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.aws/
+
+# Private keys
+*.pem
+*.ppk
+*.key
+
+# Local application data
+data/uploads/
+
+# Development and testing
+tests/
+docs/
+screenshots/
+infra/
+.pytest_cache/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Logs and coverage
+*.log
+.coverage
+coverage.xml

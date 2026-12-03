@@ -1,0 +1,41 @@
+
+name: secure-cloud-image-platform
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: secure-cloud-image-platform:0.1.0
+
+    ports:
+      - "8000:8000"
+
+    environment:
+      # Storage provider
+      STORAGE_BACKEND: ${STORAGE_BACKEND:-local}
+
+      # AWS configuration
+      AWS_REGION: ${AWS_REGION:-us-east-1}
+      AWS_DEFAULT_REGION: ${AWS_DEFAULT_REGION:-us-east-1}
+
+      # S3 bucket
+      S3_BUCKET: ${S3_BUCKET:-}
+
+      # Temporary AWS credentials
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_SESSION_TOKEN: ${AWS_SESSION_TOKEN:-}
+
+    volumes:
+      - image_uploads:/app/data/uploads
+
+    restart: unless-stopped
+
+    init: true
+
+volumes:
+  image_uploads:
+    name: secure-cloud-image-uploads
+    external: true

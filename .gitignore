@@ -1,0 +1,45 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.aws/
+
+# Private SSH keys and certificates
+*.pem
+*.ppk
+*.key
+
+# Uploaded images and local data
+data/
+uploads/
+
+# Terraform downloaded plugins and state
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+
+# Temporary AWS lab configuration
+s3-encryption.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/

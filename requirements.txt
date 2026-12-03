@@ -1,0 +1,14 @@
+# FastAPI application framework
+fastapi==0.165.1
+
+# ASGI server
+uvicorn[standard]==0.55.0
+
+# Multipart image uploads
+python-multipart==0.0.34
+
+# Image processing
+Pillow==13.0.0
+
+# AWS SDK
+boto3==1.44.18
