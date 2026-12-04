@@ -5,14 +5,21 @@ from app.services.local_storage import LocalStorage
 from app.services.s3_storage import S3Storage
 
 
-# Read storage configuration from environment variables.
+# Storage configuration
 STORAGE_BACKEND = os.getenv(
     "STORAGE_BACKEND",
     "local",
 ).strip().lower()
 
-S3_BUCKET = os.getenv("S3_BUCKET")
-AWS_REGION = os.getenv("AWS_REGION")
+# AWS configuration
+AWS_REGION = (
+    os.getenv("AWS_REGION")
+    or os.getenv("AWS_DEFAULT_REGION")
+    or "us-east-1"
+).strip()
+
+# S3 configuration
+S3_BUCKET = os.getenv("S3_BUCKET", "").strip()
 
 
 def create_storage():

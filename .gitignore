@@ -68,3 +68,5 @@ override.tf.json
 
 # Keep Terraform dependency lockfile tracked
 !.terraform.lock.hcl
+# Generated Docker image archives
+*.tar

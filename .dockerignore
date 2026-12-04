@@ -44,3 +44,5 @@ infra/
 *.log
 .coverage
 coverage.xml
+# Generated Docker image archives
+*.tar
