@@ -252,3 +252,19 @@ The repository contains automated unit and API integration tests. Test results s
 ## Project Status
 
 **AWS deployment and end-to-end S3 image upload/retrieval have been verified.** Local Docker development, an EC2-hosted FastAPI container, EC2 instance-profile authentication, and private S3 object storage are working. Production hardening (HTTPS and application-level authentication/authorization) remains outstanding.
+
+## Evidence Images
+<img width="1366" height="729" alt="image" src="https://github.com/user-attachments/assets/560fba43-3aa6-4d3f-a129-23b3ae01b50b" />
+<img width="1272" height="498" alt="image" src="https://github.com/user-attachments/assets/63bf4a5d-2616-4b09-8472-f62e1b255173" />
+<img width="1326" height="730" alt="image" src="https://github.com/user-attachments/assets/8388bb50-74fe-4199-ad17-d48ae932b51e" />
+<img width="1064" height="694" alt="image" src="https://github.com/user-attachments/assets/1ead3ed7-0bcf-45bf-bc09-4cba16a56c30" />
+<img width="1333" height="658" alt="image" src="https://github.com/user-attachments/assets/1b693d70-6775-4682-9103-db4ede28ec16" />
+<img width="1339" height="693" alt="image" src="https://github.com/user-attachments/assets/e9dafa34-8458-4dc0-9ea2-ca944a5130b6" />
+<img width="1366" height="662" alt="image" src="https://github.com/user-attachments/assets/07d679c4-8343-40f5-9621-0ee043d4f997" />
+
+
+
+
+
+
+
